@@ -1,0 +1,2 @@
+# AI-Solo
+Fancy website
