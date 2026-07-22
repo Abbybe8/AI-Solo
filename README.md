@@ -1,2 +1,2 @@
 # AI-Solo
-Fancy website
+Fancy new website that attracts 
